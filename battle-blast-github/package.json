@@ -1,0 +1,10 @@
+{
+  "name": "battle-blast",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx http-server www -p 8080"
+  },
+  "dependencies": {
+    "@capacitor/core": "^5.0.0"
+  }
+}

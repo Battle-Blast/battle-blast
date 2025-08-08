@@ -1,0 +1,6 @@
+{
+  "appId": "com.battleblast.app",
+  "appName": "Battle Blast",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
